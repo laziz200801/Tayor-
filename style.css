@@ -1,0 +1,281 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;  
+  margin: 0 auto;    
+  padding: 0 20px;   
+}
+
+body{
+    background-color: #0d565e;
+}
+.bobo {
+  background: #014E56;
+  color: #fff;
+  padding-bottom: 40px;
+}
+
+header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+}
+.menu{
+    display: none;
+    width: 35px;
+    cursor: pointer;
+}
+nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+}
+
+.login-btn {
+  border: 1px solid #fff;
+  padding: 9px 20px;
+  border-radius: 20px;
+  transition: 0.3s ease;
+  
+}
+
+.login-btn:hover {
+  background: #ffffff;
+  color: #000000;
+  transform: scale(1.05); 
+}
+
+.about {
+  display: flex;
+  gap: 90px; 
+  justify-content: center;
+  margin-top: 60px;
+}
+
+.about h2 {
+  font-size: 55px;
+}
+
+.about p {
+  margin-top: 30px;
+  font-size: 18px;
+  line-height: 1.5;
+}
+
+
+.otaa {
+  background-color: #004047;
+  padding: 60px 20px;
+  text-align: center;
+
+}
+
+.Meet h1 {
+  font-size: 50px;
+  color: #fff;
+}
+
+.bolacha {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 60px;
+  flex-wrap: wrap;
+}
+
+.Marks {
+  border: 1px solid #012F34;
+  width: 300px;
+  background: #012F34;
+  padding: 20px;
+  text-align: center;
+    box-shadow: 0px 0px 10px #169baa;
+    border-radius: 20px;
+     transition: 0.3s ease;
+      
+}
+.bolacha :hover{
+     background: #1995a3;
+ 
+  transform: scale(1.05); 
+}
+.Marks h1 {
+  margin-top: 10px;
+  color: #79C8C7;
+  font-size: 22px;
+}
+
+.Marks h2 {
+  margin-top: 10px;
+  color: #fff;
+  font-size: 18px;
+}
+
+
+.png {
+  background-color: #012F34;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.v {
+  color: #fff;
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+
+.jpg {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.jpg img {
+  width: 180px;
+  height:22.78809356689453px;
+}
+
+
+.us {
+  background-color: #F67E7E;
+  padding: 40px 20px;
+}
+
+.to {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 100px;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+.to h1 {
+  font-size: 40px;
+  color: #012F34;
+}
+
+.to button {
+  border: 2px solid #004047;
+  padding: 10px 30px;
+  border-radius: 20px;
+  color: #004047;
+  background: #F67E7E;
+  transition: 0.3s ease; 
+}
+
+.to button:hover {
+  background: #0d565e;
+  color: #000;
+  transform: scale(1.05); 
+}
+
+.myteam {
+  background-color: #002529;
+  padding: 20px;
+}
+
+.pintr {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pintr div {
+  display: flex;
+  gap: 20px;
+
+}
+.rt{
+  transition: 0.3s ease; 
+}
+.rt :hover{
+     transform: scale(1.05); 
+}
+@media (max-width: 992px) {
+  .about {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .about h2 {
+    font-size: 40px;
+  }
+
+  .Marks {
+    width: 45%;
+  }
+
+  .to {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+
+/* ===== Telefon ===== */
+@media (max-width: 576px) {
+  header nav {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+    display: none;
+  }
+  .logo{
+    display: flex;
+    gap: 150px;
+  }
+  
+.menu{
+width: 30px;
+height: 30px;
+    display: flex;
+}
+  .about h2 {
+    font-size: 28px;
+  }
+header nav {
+    justify-content: space-between;
+    align-items: center;
+}
+  .about p {
+    font-size: 15px;
+  }
+
+  .Marks {
+    width: 100%;
+  }
+
+  .to h1 {
+    font-size: 28px;
+  }
+
+  .pintr {
+    flex-direction: column;
+    gap: 15px;
+    display: flex;
+  }
+  .rt{
+    display: flex;
+  }
+}
